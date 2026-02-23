@@ -164,7 +164,8 @@
 
                 {{-- Buttons --}}
                 <div class="row mb-4 mt-2">
-                    <div class="col-md-9 text-start">
+                    {{-- <div class="col-md-9  text-start"> --}}
+                        <div class="col-12 col-md-9 d-flex flex-column flex-md-row justify-content-center justify-content-md-start gap-2">
                         <button type="submit" class="btn btn-primary">Create</button>
                         <button type="reset" class="btn btn-outline-secondary">Cancel</button>
                     </div>

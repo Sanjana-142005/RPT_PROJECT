@@ -181,7 +181,7 @@
 
             <!-- BUTTONS -->
             <div class="row mt-4" id="formButtons" style="display:none;">
-                <div class="col-md-6 d-flex gap-2">
+                <div class="col-12 col-md-9 d-flex flex-column flex-md-row justify-content-center justify-content-md-start gap-2">
                     <button type="submit" class="btn btn-primary px-5">
                         Save
                     </button>

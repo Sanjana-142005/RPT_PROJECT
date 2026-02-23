@@ -134,13 +134,13 @@
 
                 {{-- Form Buttons --}}
                 <div class="row my-4 mt-4" id="formButtons" style="display:none;">
-                    <div class="col-md-6 col-lg-4 d-flex gap-2 m-2">
+                    <div
+                        class="col-12 col-md-9 d-flex flex-column flex-md-row justify-content-center justify-content-md-start gap-2">
                         <button type="submit" class="btn btn-primary px-5">Save</button>
                         <button type="reset" class="btn btn-outline-secondary px-5 ">Clear</button>
                     </div>
                 </div>
 
-                
             </form>
         </div>
     </div>

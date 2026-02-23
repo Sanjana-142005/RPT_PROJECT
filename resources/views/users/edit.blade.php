@@ -137,7 +137,7 @@
 
             {{-- Action Buttons --}}
             <div class="row my-3 mt-2" id="actionButtons" style="display:none;">
-                <div class="col-md-9">
+                <div class="col-12 col-md-9 d-flex flex-column flex-md-row justify-content-center justify-content-md-start gap-2">
                     <button type="submit" class="btn btn-primary px-5">Save</button>
                     <a href="{{ url()->previous() }}" class="btn btn-outline-secondary px-5">Cancel</a>
                 </div>
