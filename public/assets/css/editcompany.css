@@ -1,0 +1,130 @@
+body {
+    background-color: rgb(236, 236, 238);
+}
+
+.create-company-container {
+    background-color: #fcf8f8;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.company-header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-right .edit-company-btn {
+    border: 1px solid #5e2e91;
+    color: #5e2e91;           
+    background-color: transparent; 
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.header-right .edit-company-btn:hover {
+    background-color: #5e2e91;
+    color: #fff;
+}
+
+.company-type {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #212529;
+}
+
+.header-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.85rem;
+    margin-top: 2px;
+}
+
+.header-breadcrumb i {
+    font-size: 1rem;
+    color: #6c757d;
+}
+
+.header-breadcrumb .title {
+    font-weight: 600;
+    color: #5e2e91;
+}
+
+.company-body {
+    margin-top: 20px;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+label {
+    color: #000;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.required {
+    color: red;
+}
+
+.helper-text {
+    display: block;
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin-top: 2px;
+}
+.big-switch .form-check-input {
+    width: 3.5rem;
+    height: 1.75rem;
+}
+
+.big-switch .form-check-input:checked {
+    background-color: #5e2e91;
+    border-color: #5e2e91;
+}
+
+.big-switch .form-check-label {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+
+.btn-theme-outline {
+    border: 1px solid #5e2e91;
+    color: #5e2e91;
+    background: transparent;
+    border-radius: 8px;
+
+}
+
+.btn-theme-outline:hover {
+    background-color: #652f9e;
+    color: #ffffff;
+}
+
+.btn-primary {
+    background-color: #5e2e91;
+    border-color: #5e2e91;
+   
+}
+.btn-primary:hover{
+ background-color: #8324e7;
+ border-color: #5e2e91;
+}

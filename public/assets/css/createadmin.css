@@ -1,0 +1,98 @@
+body {
+    background-color: rgb(236, 236, 238);
+}
+
+.create-company-container {
+    background-color: #fcf8f8;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.company-header {
+    display: flex;
+    align-items: center;
+    padding: 14px 24px;
+    background-color: #fff;
+}
+
+.header-left {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.company-type {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #212529;
+}
+
+.header-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.85rem;
+    margin-top: 2px;
+}
+
+.header-breadcrumb i {
+    font-size: 1rem;
+    color: #6c757d;
+}
+
+.header-breadcrumb .title {
+    font-weight: 600;
+    color: #5e2e91;
+}
+
+.company-body {
+    margin-top: 20px;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+label {
+    color: #000;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.required {
+    color: red;
+}
+
+.helper-text {
+    display: block;
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin-top: 2px;
+}
+.big-switch .form-check-input {
+    width: 3.5rem;
+    height: 1.75rem;
+}
+
+.big-switch .form-check-input:checked {
+    background-color: #5e2e91;
+    border-color: #5e2e91;
+}
+
+.big-switch .form-check-label {
+    font-size: 1rem;
+    font-weight: 500;
+}
+.btn{
+    width: 120px;
+    height: 40px;
+}
+ .btn-primary{
+ background-color: #5e2e91;
+ border-color: #5e2e91;
+}

@@ -1,0 +1,101 @@
+.table-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    overflow-x: auto;
+}
+
+.table-card table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-card th, .table-card td {
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.table-card thead {
+    background: #f5f5f5;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.table-card tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.table-card tbody tr:hover {
+    background: #e9f5ff;
+    transition: 0.2s;
+}
+
+.status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 13px;
+    display: inline-block;
+}
+
+.status.active {
+    background-color: #28a745;
+}
+
+.status.inactive {
+    background-color: #dc3545;
+}
+
+.company-header h5 {
+    font-weight: 600;
+}
+
+.company-header small {
+    color: #6c757d;
+}
+
+.btn-add-company {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+}
+
+.btn-add-company:hover {
+    background-color: #0056b3;
+    color: #fff;
+}
+
+.btn-theme-outline {
+    border: 1px solid #007bff;
+    color: #007bff;
+    background-color: transparent;
+}
+
+.btn-theme-outline:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.company-controls input[type="text"] {
+    width: 100%;
+    padding: 6px 12px;
+    border-radius: 5px;
+    border: 1px solid #ced4da;
+}
+
+.company-controls i.bi-search {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    color: #6c757d;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    padding-left: 30px;
+}
